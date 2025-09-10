@@ -394,7 +394,7 @@ process.on('SIGINT', () => {
 initDatabase().then(() => {
     const server = app.listen(PORT, () => {
         console.log(`🚀 IMTTI Server running on port ${PORT}`);
-        console.log(`📱 Website: https://imtti1-production.up.railway.app/`);
+        console.log(`📱 Website: https://imtti3-production.up.railway.app/`);
     });
 
     // Handle server errors
@@ -407,4 +407,5 @@ initDatabase().then(() => {
 }).catch((error) => {
     console.error('❌ Failed to start server:', error);
     process.exit(1);
+
 });
